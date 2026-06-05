@@ -6,7 +6,7 @@ body {
     color: #2c2c2c;
 }
 
-/* HEADER */
+/
 header {
     background: linear-gradient(135deg, #6a0dad, #9b59b6);
     color: white;
@@ -14,8 +14,7 @@ header {
     padding: 40px 20px;
 }
 
-/* IMAGE PROFIL */
-.profile-img {
+profile-img {
     width: 110px;
     height: 110px;
     border-radius: 50%; /* cercle parfait */
@@ -25,7 +24,6 @@ header {
     box-shadow: 0 3px 10px rgba(0,0,0,0.25);
 }
 
-/* TITRES */
 h1 {
     margin: 10px 0 5px 0;
 }
@@ -36,7 +34,6 @@ h2 {
     padding-left: 10px;
 }
 
-/* SECTIONS */
 section {
     background: #ffffff;
     margin: 20px auto;
@@ -46,7 +43,6 @@ section {
     box-shadow: 0 4px 12px rgba(0,0,0,0.08);
 }
 
-/* COMPÉTENCES */
 ul {
     list-style: none;
     padding: 0;
@@ -60,7 +56,6 @@ ul li {
     border-left: 4px solid #6a0dad;
 }
 
-/* PROJETS */
 .card {
     background: #f8f0ff;
     padding: 15px;
@@ -74,7 +69,7 @@ ul li {
     transform: scale(1.03);
 }
 
-/* FOOTER */
+
 footer {
     text-align: center;
     padding: 20px;
